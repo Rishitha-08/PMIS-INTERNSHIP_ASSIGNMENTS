@@ -1,0 +1,11 @@
+AIRBNB DATA ANALYSIS PROJECT
+========================================
+
+Total Listings: 48895
+Total Columns: 16
+Average Price: $152.72
+Most Popular Neighbourhood Group: Manhattan
+Most Common Room Type: Entire home/apt
+Average Minimum Nights: 7.03
+Average Reviews: 23.27
+Average Availability: 112.78 days

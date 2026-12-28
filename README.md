@@ -1,27 +1,49 @@
-PMIS Internship Assignments
 
-This repository contains the projects completed as part of my PMIS Internship. These projects demonstrate practical experience in Python programming, data analysis, data cleaning, and data visualization.
+# Airbnb Data Analysis Project
 
-Projects
+## Project Overview
+This project explores Airbnb listing data using Python
+to understand pricing, room types, neighbourhoods,
+host performance, reviews, and availability.
 
-1. Netflix Content Analysis
+## Technologies Used
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+- Jupyter Notebook / Google Colab
 
-"View Project" (./Netflix_Content_Analysis/)
+## Dataset Information
+The dataset contains 16 original columns, including:
+- Listing ID
+- Host ID
+- Neighbourhood
+- Room Type
+- Price
+- Minimum Nights
+- Number of Reviews
+- Availability
 
-Analyzed Netflix movies and TV shows to explore content trends, popular genres, country-wise distribution, and movie durations. Created visualizations to present meaningful insights.
+## Data Cleaning
+- Checked missing values
+- Checked duplicate records
+- Detected price outliers using IQR
+- Compared original and filtered prices
 
-2. NYC Airbnb Analysis
+## Exploratory Data Analysis
+- Price distribution
+- Room type analysis
+- Neighbourhood analysis
+- Host performance
+- Review analysis
+- Availability analysis
+- Correlation analysis
 
-"View Project" (./NYC_Airbnb_Analysis/)
+## Project Files
+- Graphs
+- Final Airbnb dataset
+- Analysis reports
 
-Analyzed New York City Airbnb listings to understand pricing patterns, room types, neighbourhood trends, and availability.
-
-3. Video Game Sales Analysis
-
-"View Project" (./Video_Game_Sales_Analysis/)
-
-Explored video game sales data to identify popular platforms, genres, publishers, and regional sales trends.
-
-Technologies Used
-
-Python, Pandas, NumPy, Matplotlib, Google Colab, and Jupyter Notebook.
+## Conclusion
+The project uses exploratory data analysis
+to identify patterns and relationships in Airbnb listings.
