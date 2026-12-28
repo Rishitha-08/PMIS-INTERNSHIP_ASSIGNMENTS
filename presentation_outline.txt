@@ -1,0 +1,36 @@
+
+AIRBNB DATA ANALYSIS PROJECT PRESENTATION
+
+SLIDE 1: PROJECT TITLE
+Airbnb Data Analysis Using Python
+
+SLIDE 2: PROJECT OBJECTIVE
+Analyze Airbnb listings to understand pricing,
+room types, neighbourhoods, reviews and availability.
+
+SLIDE 3: TECHNOLOGIES USED
+Python, Pandas, Matplotlib, Seaborn.
+
+SLIDE 4: DATASET OVERVIEW
+Explain the dataset rows, 16 original columns,
+and important features.
+
+SLIDE 5: DATA CLEANING
+Missing values, duplicate records,
+and price outlier detection.
+
+SLIDE 6: EXPLORATORY DATA ANALYSIS
+Explain the graphs and visualizations.
+
+SLIDE 7: PRICE ANALYSIS
+Discuss average prices, room types,
+and neighbourhood price differences.
+
+SLIDE 8: HOST AND REVIEW ANALYSIS
+Discuss host listings and guest reviews.
+
+SLIDE 9: KEY FINDINGS
+Present the actual findings from your analysis.
+
+SLIDE 10: CONCLUSION
+Summarize what you learned from the dataset.

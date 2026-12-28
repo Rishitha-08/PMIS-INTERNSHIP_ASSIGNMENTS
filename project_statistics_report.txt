@@ -1,0 +1,45 @@
+
+AIRBNB DATA ANALYSIS - PROJECT STATISTICS
+=========================================
+
+DATASET OVERVIEW
+Total Records: 48895
+Total Columns: 19
+Unique Listings: 48895
+Unique Hosts: 37457
+
+PRICE ANALYSIS
+Average Price: $152.72
+Median Price: $106.00
+Minimum Price: $0.00
+Maximum Price: $10000.00
+
+ROOM TYPE DISTRIBUTION
+room_type
+Entire home/apt    25409
+Private room       22326
+Shared room         1160
+
+TOP 5 NEIGHBOURHOODS
+neighbourhood
+Williamsburg          3920
+Bedford-Stuyvesant    3714
+Harlem                2658
+Bushwick              2465
+Upper West Side       1971
+
+HOST ANALYSIS
+Average Listings per Host: 1.31
+
+REVIEW ANALYSIS
+Average Reviews: 23.27
+
+AVAILABILITY ANALYSIS
+Average Availability: 112.78 days
+
+DATA QUALITY
+Missing Values: 0
+Duplicate Records: 0
+
+=========================================
+Report generated: 2026-12-28 07:53

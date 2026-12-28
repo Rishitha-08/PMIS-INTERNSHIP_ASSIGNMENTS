@@ -1,0 +1,41 @@
+
+AIRBNB DATA ANALYSIS PROJECT - CONCLUSION
+=========================================
+
+1. Dataset Analysis:
+The dataset contains 48895 records
+and 19 columns.
+
+2. Pricing Analysis:
+The average Airbnb listing price is
+$152.72.
+
+3. Room Type Analysis:
+The most common room type is
+Entire home/apt.
+
+4. Neighbourhood Analysis:
+The neighbourhood group with the most listings is
+Manhattan.
+
+5. Host Analysis:
+The dataset contains 37457 unique hosts.
+
+6. Guest Review Analysis:
+The average number of reviews is
+23.27.
+
+7. Availability Analysis:
+The average availability is
+112.78 days.
+
+8. Data Quality:
+Missing values: 0
+Duplicate records: 0
+
+FINAL CONCLUSION:
+This project demonstrates how Python,
+Pandas, Matplotlib and Seaborn can be used
+to analyze Airbnb listing data and discover
+useful patterns in pricing, room types,
+neighbourhoods, hosts, reviews and availability.

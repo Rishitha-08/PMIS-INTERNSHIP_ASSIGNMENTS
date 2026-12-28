@@ -1,0 +1,29 @@
+AIRBNB DATA ANALYSIS PROJECT
+========================================
+
+Total Listings: 48895
+Total Hosts: 37457
+Total Columns: 19
+
+Average Price: $152.72
+Median Price: $106.00
+
+Room Type Distribution:
+room_type
+Entire home/apt    25409
+Private room       22326
+Shared room         1160
+
+Neighbourhood Group Distribution:
+neighbourhood_group
+Manhattan        21661
+Brooklyn         20104
+Queens            5666
+Bronx             1091
+Staten Island      373
+
+Average Reviews: 23.27
+Average Availability: 112.78 days
+
+Missing Values: 0
+Duplicate Records: 0
